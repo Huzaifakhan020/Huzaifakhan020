@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, my name is HUZAIFA AHMED KHAN</h1>
 <h3 align="center">A passionate computer scientist from Pakistan</h3>
 
-- 🔭 I’m currently working on my own digital assistant **Jarvis AI**
-
 - 🌱 I’m currently learning ML/AI and JS **(AI, Machine Learning, Python, Typecript)**
 
 - 📫 How to reach me [huzaifaahmedkhan18@gmail.com](huzaifaahmedkhan18@gmail.com)
